@@ -1,0 +1,4 @@
+src/vehicle_simulator/mesh/campus/meshes/campus.dae
+src/vehicle_simulator/mesh/garage/preview/pointcloud.ply
+build/
+devel/

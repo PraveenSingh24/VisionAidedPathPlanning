@@ -1,8 +1,0 @@
-prefix=/home/praveensingh/VisionAidedScript/devel
-
-Name: depth_to_pointcloud
-Description: Description of depth_to_pointcloud
-Version: 0.0.0
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 
